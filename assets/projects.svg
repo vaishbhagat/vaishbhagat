@@ -1,57 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-label="Selected projects: AI Job Preparation Platform, AI Smart Traffic Light Control, EV Charging Demand Prediction, and more on GitHub">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Selected work: AI Job Preparation Platform, AI Smart Traffic Light Control, EV Charging Demand Prediction, and more on GitHub">
   <defs>
     <linearGradient id="pj-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#190B12"/>
       <stop offset="1" stop-color="#10070C"/>
     </linearGradient>
     <linearGradient id="pj-card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#451126" stop-opacity="0.75"/>
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.7"/>
       <stop offset="1" stop-color="#190B12"/>
     </linearGradient>
   </defs>
   <style>
-    .rise { animation: rise 1s ease-out both; }
-    .r1 { animation-delay: 0.1s; }
-    .r2 { animation-delay: 0.25s; }
-    .r3 { animation-delay: 0.4s; }
-    .r4 { animation-delay: 0.55s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .up { animation: up 1s ease-out both; }
+    .p1 { animation-delay: 0.1s; } .p2 { animation-delay: 0.25s; } .p3 { animation-delay: 0.4s; } .p4 { animation-delay: 0.55s; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect width="1280" height="620" rx="18" fill="url(#pj-bg)"/>
-  <text x="56" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8F0F3">Selected projects</text>
-  <text x="56" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#C77B9B">Real work with repositories you can open.</text>
+  <rect width="1280" height="640" rx="20" fill="url(#pj-bg)" stroke="#451126" stroke-width="2"/>
+  <text x="56" y="58" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#C77B9B">03 · SELECTED WORK</text>
+  <text x="56" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#F8F0F3">Projects, <tspan font-style="italic" fill="#E5B5C7">built end to end.</tspan></text>
 
-  <g class="rise r1">
-    <rect x="56" y="118" width="572" height="222" rx="16" fill="url(#pj-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="84" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F8F0F3">AI Job Preparation Platform</text>
-    <text x="84" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">Reads your resume with the Gemini API, finds</text>
-    <text x="84" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">skill gaps and builds an ATS-friendly resume.</text>
-    <text x="84" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#C77B9B">MERN · Gemini API · JWT</text>
-    <text x="84" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8F0F3">View repo -&gt;</text>
+  <g class="up p1">
+    <rect x="56" y="136" width="572" height="224" rx="18" fill="url(#pj-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="84" y="176" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">WEB · AI · GENAI</text>
+    <text x="84" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F8F0F3">AI Job Preparation Platform</text>
+    <text x="84" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">Reads your resume with the Gemini API, finds</text>
+    <text x="84" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">skill gaps and builds an ATS-friendly resume.</text>
+    <text x="84" y="330" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#E5B5C7">MERN · GEMINI API · JWT</text>
   </g>
-  <g class="rise r2">
-    <rect x="652" y="118" width="572" height="222" rx="16" fill="url(#pj-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="680" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F8F0F3">AI Smart Traffic Light Control</text>
-    <text x="680" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">Detects traffic density in real time and adapts</text>
-    <text x="680" y="220" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">signals at a four-way junction: 92% at 30 FPS.</text>
-    <text x="680" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#C77B9B">YOLOv8 · OpenCV · Python</text>
-    <text x="680" y="304" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8F0F3">View repo -&gt;</text>
+  <g class="up p2">
+    <rect x="652" y="136" width="572" height="224" rx="18" fill="url(#pj-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="680" y="176" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">COMPUTER VISION</text>
+    <text x="680" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F8F0F3">AI Smart Traffic Light</text>
+    <text x="680" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">Detects traffic density in real time and adapts</text>
+    <text x="680" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">signals at a four-way junction: 92% at 30 FPS.</text>
+    <text x="680" y="330" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#E5B5C7">YOLOV8 · OPENCV · PYTHON</text>
   </g>
-  <g class="rise r3">
-    <rect x="56" y="362" width="572" height="222" rx="16" fill="url(#pj-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="84" y="404" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F8F0F3">EV Charging Demand Prediction</text>
-    <text x="84" y="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">Predicts charging demand from 59,000+ sessions,</text>
-    <text x="84" y="464" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">with an R² score of 0.75.</text>
-    <text x="84" y="506" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#C77B9B">XGBoost · Random Forest · Pandas</text>
-    <text x="84" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8F0F3">View repo -&gt;</text>
+  <g class="up p3">
+    <rect x="56" y="384" width="572" height="224" rx="18" fill="url(#pj-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="84" y="424" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">MACHINE LEARNING</text>
+    <text x="84" y="466" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F8F0F3">EV Charging Demand</text>
+    <text x="84" y="504" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">Predicts charging demand from 59,000+ sessions,</text>
+    <text x="84" y="528" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">with an R² score of 0.75.</text>
+    <text x="84" y="578" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#E5B5C7">XGBOOST · RANDOM FOREST · PANDAS</text>
   </g>
-  <g class="rise r4">
-    <rect x="652" y="362" width="572" height="222" rx="16" fill="url(#pj-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="680" y="404" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F8F0F3">More on my GitHub</text>
-    <text x="680" y="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">Web apps, machine learning experiments and</text>
-    <text x="680" y="464" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#E5B5C7">everything else I am building.</text>
-    <text x="680" y="506" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#C77B9B">All repositories</text>
-    <text x="680" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8F0F3">Open GitHub -&gt;</text>
+  <g class="up p4">
+    <rect x="652" y="384" width="572" height="224" rx="18" fill="url(#pj-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="680" y="424" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">ALL REPOSITORIES</text>
+    <text x="680" y="466" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#F8F0F3">More on my GitHub</text>
+    <text x="680" y="504" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">Web apps, machine learning experiments and</text>
+    <text x="680" y="528" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#E5B5C7">everything else I am building.</text>
+    <text x="680" y="578" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#E5B5C7">OPEN THE REPOSITORY LIST →</text>
   </g>
 </svg>

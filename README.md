@@ -1,18 +1,30 @@
 <div align="center">
 
-<img src="assets/vaishnavi-hero.svg" alt="Hello, I am Vaishnavi Bhagat. Software Developer, AI Engineer and Full Stack Web Developer, Pune, India" width="100%">
+<img src="assets/vaishnavi-hero.svg" alt="Vaishnavi Bhagat. Software Developer, AI Engineer and Full Stack Web Developer, Pune, India. B.Tech CSE at IIIT Pune" width="100%">
 
-**Full stack developer and AI engineer · B.Tech CSE at IIIT Pune**
-
-[LinkedIn](https://www.linkedin.com/in/vaishnavi-bhagat-877878271) · [GitHub](https://github.com/vaishbhagat) · [Email](mailto:vaishnavibhagat2750@gmail.com)
-
-</div>
+<img src="assets/about.svg" alt="About: building AI and full stack products, from the model to the interface" width="100%">
 
 <br>
 
-## About
+<img src="assets/achievements.svg" alt="Recognition: 450+ DSA problems solved, Odoo Hackathon 2026 finalist, Women Who Master Hackathon 2026 finalist, Deutsche Bank Engineering Mentee" width="100%">
 
-Building AI and full stack products, from the model to the interface. Currently exploring generative AI, LLMs and agent frameworks.
+<br>
+
+<img src="assets/projects.svg" alt="Selected work: AI Job Preparation Platform, AI Smart Traffic Light Control, EV Charging Demand Prediction, and more on GitHub" width="100%">
+
+<br>
+
+<img src="assets/skills.svg" alt="Skills: Python, C++, JavaScript, SQL; machine learning and computer vision; React, Node.js and Express; MongoDB, MySQL, Git and Postman" width="100%">
+
+<br>
+
+**Links**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaishnavi%20Bhagat-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3)](https://www.linkedin.com/in/vaishnavi-bhagat-877878271)
+[![GitHub](https://img.shields.io/badge/GitHub-vaishbhagat-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3)](https://github.com/vaishbhagat)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-701A3D?style=for-the-badge&logo=gmail&logoColor=F8F0F3)](mailto:vaishnavibhagat2750@gmail.com)
+
+</div>
 
 ## Experience
 
@@ -25,14 +37,6 @@ Building AI and full stack products, from the model to the interface. Currently 
 
 - Built a responsive IPO dashboard with 30+ entries, with secure login and 99% accurate return calculations
 
-<div align="center">
-
-<img src="assets/achievements.svg" alt="Achievements: 450+ DSA problems solved, Odoo Hackathon 2026 finalist, Women Who Master Hackathon 2026 finalist, Deutsche Bank Engineering Mentee" width="100%">
-
-<img src="assets/projects.svg" alt="Selected projects: AI Job Preparation Platform, AI Smart Traffic Light Control, EV Charging Demand Prediction, and more on GitHub" width="100%">
-
-</div>
-
 ## Projects
 
 | Project | What it does | Tech |
@@ -42,20 +46,13 @@ Building AI and full stack products, from the model to the interface. Currently 
 | [EV Charging Demand Prediction](https://github.com/vaishbhagat/AI-Based-EV-Charging-Prediction-System) | Predicts charging demand from 59,000+ sessions (R² 0.75) | XGBoost, Random Forest, Pandas |
 | [More on my GitHub](https://github.com/vaishbhagat?tab=repositories) | Web apps, machine learning experiments and more | All repositories |
 
-<div align="center">
+## Achievements
 
-<img src="assets/tools.svg" alt="Tools I reach for: Python, JavaScript, C++, React, Node.js, Express, HTML5, CSS3, Tailwind, MongoDB, MySQL, OpenCV, Pandas, Git, GitHub, Postman" width="100%">
-
-</div>
-
-## Skills
-
-- **Languages:** Python, C++, JavaScript, SQL
-- **Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, SDLC
-- **AI & ML:** Machine Learning, Computer Vision, YOLOv8, Scikit-learn, XGBoost, LLMs, Prompt Engineering, Gemini API
-- **Data:** Pandas, NumPy, EDA, Feature Engineering, Data Visualization
-- **Web:** React.js, Node.js, Express.js, HTML5, CSS3, REST APIs, JWT
-- **Databases & tools:** MongoDB, MySQL, Git, GitHub, Postman
+- Solved 450+ coding problems across LeetCode and Striver's A2Z DSA Sheet
+- Finalist, Odoo Hackathon 2026 (out of 20,000+ teams)
+- Finalist, Women Who Master Hackathon 2026
+- Selected as Deutsche Bank Engineering Mentee (top 200 in India)
+- 97.73 percentile in Naukri Campus Young Turks 2025
 
 ## Education
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Skills: Python, C++, JavaScript, SQL; AI and machine learning; backend and web; databases and tools">
+  <defs>
+    <linearGradient id="sk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <linearGradient id="sk-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .up { animation: up 1s ease-out both; }
+    .s1 { animation-delay: 0.1s; } .s2 { animation-delay: 0.25s; } .s3 { animation-delay: 0.4s; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1280" height="400" rx="20" fill="url(#sk-bg)" stroke="#451126" stroke-width="2"/>
+  <text x="56" y="58" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#C77B9B">04 · SKILLS</text>
+  <text x="56" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#F8F0F3">Tools I <tspan font-style="italic" fill="#E5B5C7">reach for.</tspan></text>
+  <text x="56" y="142" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#E5B5C7">PYTHON · C++ · JAVASCRIPT · SQL</text>
+
+  <g class="up s1">
+    <rect x="56" y="170" width="372" height="196" rx="16" fill="url(#sk-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="80" y="206" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">AI &amp; DATA</text>
+    <text x="80" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">Machine Learning · Computer Vision</text>
+    <text x="80" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">YOLOv8 · Scikit-learn · XGBoost</text>
+    <text x="80" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">LLMs · Gemini API · Pandas · NumPy</text>
+    <text x="80" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">EDA · Feature Engineering · Visualization</text>
+  </g>
+  <g class="up s2">
+    <rect x="454" y="170" width="372" height="196" rx="16" fill="url(#sk-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="478" y="206" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">BACKEND &amp; WEB</text>
+    <text x="478" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">React.js · Node.js · Express.js</text>
+    <text x="478" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">HTML5 · CSS3 · REST APIs</text>
+    <text x="478" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">JWT Authentication</text>
+    <text x="478" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">Frontend to API, end to end</text>
+  </g>
+  <g class="up s3">
+    <rect x="852" y="170" width="372" height="196" rx="16" fill="url(#sk-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="876" y="206" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#C77B9B">DATA &amp; TOOLS</text>
+    <text x="876" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">MongoDB · MySQL</text>
+    <text x="876" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">Git · GitHub · Postman</text>
+    <text x="876" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#F8F0F3">DSA · OOP · DBMS · OS · SDLC</text>
+    <text x="876" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">Core CS foundations</text>
+  </g>
+</svg>

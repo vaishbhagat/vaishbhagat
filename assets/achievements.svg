@@ -1,49 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="Achievements: 450+ DSA problems solved, Odoo Hackathon 2026 finalist, Women Who Master Hackathon 2026 finalist, Deutsche Bank Engineering Mentee">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Recognition: 450+ DSA problems solved, Odoo Hackathon 2026 finalist, Women Who Master Hackathon 2026 finalist, Deutsche Bank Engineering Mentee in top 200 in India">
   <defs>
     <linearGradient id="ac-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#190B12"/>
       <stop offset="1" stop-color="#10070C"/>
     </linearGradient>
     <linearGradient id="ac-card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#451126" stop-opacity="0.9"/>
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0.85"/>
       <stop offset="1" stop-color="#190B12"/>
     </linearGradient>
   </defs>
   <style>
-    .rise { animation: rise 1s ease-out both; }
-    .r1 { animation-delay: 0.1s; }
-    .r2 { animation-delay: 0.25s; }
-    .r3 { animation-delay: 0.4s; }
-    .r4 { animation-delay: 0.55s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .up { animation: up 1s ease-out both; }
+    .a1 { animation-delay: 0.1s; } .a2 { animation-delay: 0.25s; } .a3 { animation-delay: 0.4s; } .a4 { animation-delay: 0.55s; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect width="1280" height="330" rx="18" fill="url(#ac-bg)"/>
-  <text x="56" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8F0F3">Proof, on the record.</text>
-  <text x="56" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#C77B9B">Verified achievements from my resume.</text>
+  <rect width="1280" height="360" rx="20" fill="url(#ac-bg)" stroke="#451126" stroke-width="2"/>
+  <text x="56" y="58" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#C77B9B">02 · RECOGNITION</text>
+  <text x="56" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#F8F0F3">Proof, <tspan font-style="italic" fill="#E5B5C7">on the record.</tspan></text>
 
-  <g class="rise r1">
-    <rect x="56" y="118" width="280" height="168" rx="16" fill="url(#ac-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="80" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#F8F0F3">450+</text>
-    <text x="80" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E5B5C7">coding problems solved</text>
-    <text x="80" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#C77B9B">LeetCode and Striver A2Z DSA Sheet</text>
+  <g class="up a1">
+    <rect x="56" y="140" width="280" height="180" rx="18" fill="url(#ac-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="80" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#F8F0F3">450+</text>
+    <text x="80" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#E5B5C7">DSA PROBLEMS SOLVED</text>
+    <text x="80" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">LeetCode and Striver A2Z</text>
   </g>
-  <g class="rise r2">
-    <rect x="356" y="118" width="280" height="168" rx="16" fill="url(#ac-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="380" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F8F0F3">Finalist</text>
-    <text x="380" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E5B5C7">Odoo Hackathon 2026</text>
-    <text x="380" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#C77B9B">Final round among 20,000+ teams</text>
+  <g class="up a2">
+    <rect x="356" y="140" width="280" height="180" rx="18" fill="url(#ac-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="380" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#F8F0F3">Finalist</text>
+    <text x="380" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#E5B5C7">ODOO HACKATHON 2026</text>
+    <text x="380" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">Final round, 20,000+ teams</text>
   </g>
-  <g class="rise r3">
-    <rect x="656" y="118" width="280" height="168" rx="16" fill="url(#ac-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="680" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F8F0F3">Finalist</text>
-    <text x="680" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E5B5C7">Women Who Master Hackathon</text>
-    <text x="680" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#C77B9B">2026</text>
+  <g class="up a3">
+    <rect x="656" y="140" width="280" height="180" rx="18" fill="url(#ac-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="680" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#F8F0F3">Finalist</text>
+    <text x="680" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#E5B5C7">WOMEN WHO MASTER 2026</text>
+    <text x="680" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">Hackathon finalist</text>
   </g>
-  <g class="rise r4">
-    <rect x="956" y="118" width="268" height="168" rx="16" fill="url(#ac-card)" stroke="#701A3D" stroke-width="2"/>
-    <text x="980" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F8F0F3">Top 200</text>
-    <text x="980" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#E5B5C7">Deutsche Bank Mentee</text>
-    <text x="980" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#C77B9B">Engineering mentee, India</text>
+  <g class="up a4">
+    <rect x="956" y="140" width="268" height="180" rx="18" fill="url(#ac-card)" stroke="#9E2A5A" stroke-width="1.5"/>
+    <text x="980" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="#F8F0F3">Top 200</text>
+    <text x="980" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1" fill="#E5B5C7">DEUTSCHE BANK</text>
+    <text x="980" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#C77B9B">Engineering mentee, India</text>
   </g>
 </svg>
