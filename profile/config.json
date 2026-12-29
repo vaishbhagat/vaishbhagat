@@ -1,0 +1,69 @@
+{
+  "username": "vaishbhagat",
+  "name": "Vaishnavi Bhagat",
+  "headerName": "VAISHNAVI",
+  "roles": "Software Developer · AI Engineer · Full Stack Web Developer",
+  "location": "Pune, India · B.Tech CSE at IIIT Pune",
+  "email": "",
+  "about": [
+    { "text": "Exploring generative AI, LLMs and AI agent frameworks", "when": "today" },
+    { "text": "Ship AI job preparation platform with Gemini API", "when": "2026" },
+    { "text": "Join Codify Software Solutions as Web Developer Intern", "when": "Jan 2026" },
+    { "text": "Reach 97.73 percentile in Naukri Campus Young Turks", "when": "2025" },
+    { "text": "Intern at Bluestock Fintech, build an IPO dashboard", "when": "May-Jul 2025" },
+    { "text": "Selected as Deutsche Bank Engineering Mentee (top 200 in India)", "when": "award" },
+    { "text": "Start B.Tech in Computer Science at IIIT Pune", "when": "initial" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered-Job-Preparation-Platform",
+      "url": "https://github.com/vaishbhagat/AI-Powered-Job-Preparation-Platform",
+      "description": "Reads your resume with the Gemini API, finds skill gaps and builds an ATS-friendly resume.",
+      "language": "JavaScript",
+      "tags": ["MERN", "Gemini API", "JWT"]
+    },
+    {
+      "name": "AI-Powered-Smart-Control-Traffic-Light",
+      "url": "https://github.com/vaishbhagat/AI-Powered-Smart-Control-Traffic-Light",
+      "description": "Detects traffic density in real time and adapts the signals at a four-way junction. 92% accuracy at 30 FPS.",
+      "language": "Python",
+      "tags": ["YOLOv8", "OpenCV"]
+    },
+    {
+      "name": "AI-Based-EV-Charging-Prediction-System",
+      "url": "https://github.com/vaishbhagat/AI-Based-EV-Charging-Prediction-System",
+      "description": "Predicts charging demand from 59,000+ sessions, with an R² score of 0.75.",
+      "language": "Python",
+      "tags": ["XGBoost", "Random Forest", "Pandas"]
+    },
+    {
+      "name": "More on my GitHub",
+      "url": "https://github.com/vaishbhagat?tab=repositories",
+      "description": "Web apps, machine learning experiments and everything else I am building.",
+      "language": null,
+      "tags": ["All repositories"]
+    }
+  ],
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/vaishnavi-bhagat-877878271", "icon": "linkedin" },
+    { "label": "GitHub", "url": "https://github.com/vaishbhagat", "icon": "github" }
+  ]
+}
