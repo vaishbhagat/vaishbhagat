@@ -6,31 +6,100 @@
   "location": "Pune, India · B.Tech CSE at IIIT Pune",
   "email": "vaishnavibhagat2750@gmail.com",
   "about": [
-    { "text": "Exploring generative AI, LLMs and AI agent frameworks", "when": "today" },
-    { "text": "Ship AI job preparation platform with Gemini API", "when": "2026" },
-    { "text": "Join Codify Software Solutions as Web Developer Intern", "when": "Jan 2026" },
-    { "text": "Reach 97.73 percentile in Naukri Campus Young Turks", "when": "2025" },
-    { "text": "Intern at Bluestock Fintech, build an IPO dashboard", "when": "May-Jul 2025" },
-    { "text": "Selected as Deutsche Bank Engineering Mentee (top 200 in India)", "when": "award" },
-    { "text": "Start B.Tech in Computer Science at IIIT Pune", "when": "initial" }
+    {
+      "text": "Exploring generative AI, LLMs and AI agent frameworks",
+      "when": "today"
+    },
+    {
+      "text": "Ship AI job preparation platform with Gemini API",
+      "when": "2026"
+    },
+    {
+      "text": "Join Codify Software Solutions as Web Developer Intern",
+      "when": "Jan 2026"
+    },
+    {
+      "text": "Reach 97.73 percentile in Naukri Campus Young Turks",
+      "when": "2025"
+    },
+    {
+      "text": "Intern at Bluestock Fintech, build an IPO dashboard",
+      "when": "May-Jul 2025"
+    },
+    {
+      "text": "Selected as Deutsche Bank Engineering Mentee (top 200 in India)",
+      "when": "award"
+    },
+    {
+      "text": "Start B.Tech in Computer Science at IIIT Pune",
+      "when": "initial"
+    }
   ],
   "stack": [
-    { "name": "Python", "icon": "python" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "C++", "icon": "cplusplus" },
-    { "name": "React", "icon": "react" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Express", "icon": "express" },
-    { "name": "HTML5", "icon": "html5" },
-    { "name": "CSS3", "icon": "css3" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "MySQL", "icon": "mysql" },
-    { "name": "OpenCV", "icon": "opencv" },
-    { "name": "Pandas", "icon": "pandas" },
-    { "name": "Git", "icon": "git" },
-    { "name": "GitHub", "icon": "github" },
-    { "name": "Postman", "icon": "postman" }
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "OpenCV",
+      "icon": "opencv"
+    },
+    {
+      "name": "Pandas",
+      "icon": "pandas"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "Postman",
+      "icon": "postman"
+    }
   ],
   "projects": [
     {
@@ -38,32 +107,79 @@
       "url": "https://github.com/vaishbhagat/AI-Powered-Job-Preparation-Platform",
       "description": "Reads your resume with the Gemini API, finds skill gaps and builds an ATS-friendly resume.",
       "language": "JavaScript",
-      "tags": ["MERN", "Gemini API", "JWT"]
+      "tags": [
+        "MERN",
+        "Gemini API",
+        "JWT"
+      ]
     },
     {
       "name": "AI-Powered-Smart-Control-Traffic-Light",
       "url": "https://github.com/vaishbhagat/AI-Powered-Smart-Control-Traffic-Light",
       "description": "Detects traffic density in real time and adapts the signals at a four-way junction. 92% accuracy at 30 FPS.",
       "language": "Python",
-      "tags": ["YOLOv8", "OpenCV"]
+      "tags": [
+        "YOLOv8",
+        "OpenCV"
+      ]
     },
     {
       "name": "AI-Based-EV-Charging-Prediction-System",
       "url": "https://github.com/vaishbhagat/AI-Based-EV-Charging-Prediction-System",
       "description": "Predicts charging demand from 59,000+ sessions, with an R² score of 0.75.",
       "language": "Python",
-      "tags": ["XGBoost", "Random Forest", "Pandas"]
+      "tags": [
+        "XGBoost",
+        "Random Forest",
+        "Pandas"
+      ]
     },
     {
       "name": "More on my GitHub",
       "url": "https://github.com/vaishbhagat?tab=repositories",
       "description": "Web apps, machine learning experiments and everything else I am building.",
       "language": null,
-      "tags": ["All repositories"]
+      "tags": [
+        "All repositories"
+      ]
     }
   ],
   "links": [
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/vaishnavi-bhagat-877878271", "icon": "linkedin" },
-    { "label": "GitHub", "url": "https://github.com/vaishbhagat", "icon": "github" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vaishnavi-bhagat-877878271",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/vaishbhagat",
+      "icon": "github"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Web Developer",
+      "org": "Codify Software Solutions",
+      "when": "Jan 2026 – Present",
+      "points": [
+        "Built and deployed a 25+ page React and Node.js site with 20+ reusable components",
+        "Built 15+ REST API endpoints with Express.js, backed by MySQL",
+        "Improved data accuracy by 30% through optimized backend operations"
+      ]
+    },
+    {
+      "role": "Software Development Engineer",
+      "org": "Bluestock Fintech",
+      "when": "May 2025 – Jul 2025",
+      "points": [
+        "Built a responsive IPO dashboard with 30+ IPO entries",
+        "Added secure authentication and listing gain and return calculations (99% accuracy)"
+      ]
+    }
+  ],
+  "achievements": [
+    "Solved 450+ problems on LeetCode and Striver’s A2Z DSA sheet",
+    "Finalist, Odoo Hackathon 2026 (out of 20,000+ teams)",
+    "Finalist, Women Who Master Hackathon 2026 (top 3,000)"
   ]
 }

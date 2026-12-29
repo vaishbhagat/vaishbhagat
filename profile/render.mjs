@@ -209,46 +209,6 @@ function squareCounts(items, total = 100) {
   return counts;
 }
 
-// ---------- photo: face crop, 40x40, seven blue shades ----------
-async function photoLevels() {
-  const avatar = path.join(HERE, 'avatar.jpg');
-  const meta = await sharp(avatar).metadata();
-  // The crop is centred on the face. Adjust these numbers if the framing changes.
-  const size = Math.round(Math.min(meta.width, meta.height) * 0.62);
-  const left = Math.max(0, Math.min(meta.width - size, Math.round(meta.width * 0.59 - size / 2)));
-  const top = Math.max(0, Math.min(meta.height - size, Math.round(meta.height * 0.37 - size / 2)));
-  const data = await sharp(avatar)
-    .extract({ left, top, width: size, height: size })
-    .grayscale()
-    .normalise()
-    .resize(40, 40, { kernel: 'lanczos3' })
-    .sharpen({ sigma: 1.2, m1: 1.2, m2: 2.5 }) // local contrast: glasses and smile stay clear
-    .raw()
-    .toBuffer();
-
-  const inside = [];
-  for (let y = 0; y < 40; y++)
-    for (let x = 0; x < 40; x++) {
-      const dx = (x - 19.5) / 18.5;
-      const dy = (y - 19.5) / 19.5;
-      if (dx * dx + dy * dy <= 1) inside.push(data[y * 40 + x]);
-    }
-  inside.sort((a, b) => a - b);
-  const lo = inside[Math.floor(inside.length * 0.02)];
-  const hi = inside[Math.floor(inside.length * 0.98)];
-
-  const levels = new Array(1600).fill(-1);
-  for (let y = 0; y < 40; y++)
-    for (let x = 0; x < 40; x++) {
-      const dx = (x - 19.5) / 18.5;
-      const dy = (y - 19.5) / 19.5;
-      if (dx * dx + dy * dy > 1) continue;
-      const v = Math.min(1, Math.max(0, (data[y * 40 + x] - lo) / Math.max(1, hi - lo)));
-      levels[y * 40 + x] = Math.min(6, Math.floor(Math.pow(v, 0.9) * 7));
-    }
-  return levels;
-}
-
 // ---------- 5x7 pixel font for the header name ----------
 const GLYPH = {
   V: ['10001', '10001', '10001', '10001', '10001', '01010', '00100'],
@@ -262,28 +222,14 @@ const GLYPH = {
 // ---------- cards ----------
 // Each card returns { w, h, alt, inner }.
 
-function headerCard(th, levels) {
+function headerCard(th) {
   let s = rect(1, 1, 1278, 418, th.panel, `rx="18" stroke="${th.line}" stroke-width="2"`);
 
-  // Photo as squares. Outside the face ellipse the squares stay empty.
-  for (let y = 0; y < 40; y++)
-    for (let x = 0; x < 40; x++) {
-      const px = 40 + x * 9.5;
-      const py = 20 + y * 9.5;
-      const L = levels[y * 40 + x];
-      if (L < 0) {
-        s += `<rect x="${f(px)}" y="${f(py)}" width="8.4" height="8.4" rx="1.8" fill="${th.empty}"/>`;
-      } else {
-        const d = (0.3 + 1.6 * ((x + y) / 78)).toFixed(2);
-        s += `<rect class="p" style="--d:${d}s" x="${f(px)}" y="${f(py)}" width="8.4" height="8.4" rx="1.8" fill="${th.photo[L]}"/>`;
-      }
-    }
-
   // Name: a contribution-style grid that lights up letter by letter.
-  const NX = 480;
-  const NY = 64;
-  const P = 15;
-  const S = 12.5;
+  const P = 22;
+  const S = 18;
+  const NX = Math.round((1280 - (53 * P - (P - S))) / 2);
+  const NY = 80;
   const COLS = 53;
   const ROWS = 7;
   const lit = Array.from({ length: ROWS }, () => Array(COLS).fill(false));
@@ -294,7 +240,7 @@ function headerCard(th, levels) {
   });
   const rng = mulberry32(2026);
   // Background graph stays pale, so the finished name reads clearly on top of it.
-  const shades = [0, 0, 0, 0, 0, 1, 1, 2];
+  const shades = [0, 0, 0, 0, 0, 0, 1];
   for (let r = 0; r < ROWS; r++)
     for (let c = 0; c < COLS; c++) {
       const lv = shades[Math.floor(rng() * shades.length)];
@@ -313,9 +259,9 @@ function headerCard(th, levels) {
     `<stop offset=".5" stop-color="${th.shine}" stop-opacity=".6"/><stop offset="1" stop-color="${th.shine}" stop-opacity="0"/></linearGradient></defs>`;
   s += `<g clip-path="url(#nc)"><rect class="shine" x="${NX - 160}" y="${NY - 6}" width="160" height="${ROWS * P + 12}" fill="url(#sg)" opacity="0"/></g>`;
 
-  s += text(NX, 236, CFG.roles, `font-size="20" font-weight="700" fill="${th.text}"`);
-  s += text(NX, 272, CFG.location, `font-size="18" fill="${th.muted}"`);
-  s += text(NX, 318, `@${CFG.username}`, `font-size="16" fill="${th.accent}"`);
+  s += text(NX, 290, CFG.roles, `font-size="20" font-weight="700" fill="${th.text}"`);
+  s += text(NX, 326, CFG.location, `font-size="18" fill="${th.muted}"`);
+  s += text(NX, 362, `@${CFG.username}`, `font-size="16" fill="${th.accent}"`);
   return { w: 1280, h: 420, alt: `${CFG.name}, ${CFG.roles}, ${CFG.location}`, inner: s };
 }
 
@@ -622,6 +568,41 @@ function footerCard(th) {
   return { w: W, h: H, alt: 'Footer: git push origin main', inner: s };
 }
 
+function experienceCard(th) {
+  const W = 1280;
+  const jobs = CFG.experience;
+  const H = 110 + jobs.reduce((a, j) => a + 56 + j.points.length * 26 + 24, 0);
+  let s = rect(1, 1, W - 2, H - 2, th.panel, `rx="18" stroke="${th.line}" stroke-width="2"`);
+  s += text(52, 56, 'Experience', `font-size="24" font-weight="700" fill="${th.text}"`);
+  let y = 104;
+  jobs.forEach((j, i) => {
+    s += `<g class="q" style="--d:${(i * 0.4).toFixed(2)}s">`;
+    s += text(52, y, j.role, `font-size="20" font-weight="700" fill="${th.accent}"`);
+    s += text(52, y + 24, `${j.org} · ${j.when}`, `font-size="15" fill="${th.muted}"`);
+    j.points.forEach((p, k) => {
+      s += text(72, y + 50 + k * 26, `- ${p}`, `font-size="15" fill="${th.text}"`);
+    });
+    s += `</g>`;
+    y += 56 + j.points.length * 26 + 24;
+  });
+  return { w: W, h: H, alt: `Experience: ${jobs.map((j) => `${j.role} at ${j.org}`).join('; ')}`, inner: s };
+}
+
+function achievementsCard(th) {
+  const W = 1280;
+  const items = CFG.achievements;
+  const H = 110 + items.length * 40;
+  let s = rect(1, 1, W - 2, H - 2, th.panel, `rx="18" stroke="${th.line}" stroke-width="2"`);
+  s += text(52, 56, 'Achievements', `font-size="24" font-weight="700" fill="${th.text}"`);
+  items.forEach((t, i) => {
+    s += `<g class="q" style="--d:${(i * 0.25).toFixed(2)}s">`;
+    s += `<circle cx="60" cy="${102 + i * 40}" r="6" fill="${th.accent}"/>`;
+    s += text(80, 108 + i * 40, t, `font-size="17" fill="${th.text}"`);
+    s += `</g>`;
+  });
+  return { w: W, h: H, alt: `Achievements: ${items.join('; ')}`, inner: s };
+}
+
 // ---------- assemble and write ----------
 async function writeCard(name, theme, fn) {
   TXT = '';
@@ -637,12 +618,13 @@ async function writeCard(name, theme, fn) {
 async function main() {
   await rm(CARDS, { recursive: true, force: true });
   await mkdir(CARDS, { recursive: true });
-  const levels = await photoLevels();
 
   const cardList = [
-    ['header', (th) => headerCard(th, levels)],
+    ['header', (th) => headerCard(th)],
     ['about', (th) => aboutCard(th)],
     ['stack', (th) => stackCard(th)],
+    ['experience', (th) => experienceCard(th)],
+    ['achievements', (th) => achievementsCard(th)],
     ['stats', (th) => statsCard(th)],
     ['languages', (th) => languagesCard(th)],
     ['streak', (th) => streakCard(th)],
@@ -692,6 +674,10 @@ ${img('header', `${CFG.name}, ${CFG.roles}, ${CFG.location}`, 'width="100%"')}
 ${img('about', 'Git log of my milestones', 'width="100%"')}
 
 ${img('stack', `Tech stack: ${CFG.stack.map((t) => t.name).join(', ')}`, 'width="100%"')}
+
+${img('experience', `Experience: ${CFG.experience.map((j) => `${j.role} at ${j.org}`).join('; ')}`, 'width="100%"')}
+
+${img('achievements', `Achievements: ${CFG.achievements.join('; ')}`, 'width="100%"')}
 
 <p align="center">
 ${img('stats', 'Stats: commits, pull requests, issues, stars and repositories', 'width="49%"')}

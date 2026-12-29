@@ -8,6 +8,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Tech stack: Python, JavaScript, C++, React, Node.js, Express, HTML5, CSS3, Tailwind, MongoDB, MySQL, OpenCV, Pandas, Git, GitHub, Postman" src="profile/cards/stack-light.svg" width="100%"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/experience-dark.svg"><img alt="Experience: Full Stack Web Developer at Codify Software Solutions; Software Development Engineer at Bluestock Fintech" src="profile/cards/experience-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/achievements-dark.svg"><img alt="Achievements: Solved 450+ problems on LeetCode and Striver’s A2Z DSA sheet; Finalist, Odoo Hackathon 2026 (out of 20,000+ teams); Finalist, Women Who Master Hackathon 2026 (top 3,000)" src="profile/cards/achievements-light.svg" width="100%"></picture>
+
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="Stats: commits, pull requests, issues, stars and repositories" src="profile/cards/stats-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Most used languages, by share of code" src="profile/cards/languages-light.svg" width="49%"></picture>
