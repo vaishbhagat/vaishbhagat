@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/vaishnavi-hero.svg" alt="Vaishnavi Bhagat. Software Developer, AI Engineer and Full Stack Web Developer, Pune, India. B.Tech CSE at IIIT Pune" width="100%">
+<img src="assets/hero.png" alt="Vaishnavi Bhagat. Software Developer, AI Engineer and Full Stack Web Developer, Pune, India. B.Tech CSE at IIIT Pune" width="100%">
 
 <img src="assets/about.svg" alt="About: building AI and full stack products, from the model to the interface" width="100%">
 
