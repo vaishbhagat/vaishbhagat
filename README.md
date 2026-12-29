@@ -30,6 +30,7 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/vaishnavi-bhagat-877878271"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="LinkedIn" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
 <a href="https://github.com/vaishbhagat"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+<a href="mailto:vaishnavibhagat2750@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Email" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="Footer: git push origin main" src="profile/cards/footer-light.svg" width="100%"></picture>
