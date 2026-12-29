@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Tools I reach for: Python, JavaScript, C++, React, Node.js, Express, HTML5, CSS3, Tailwind, MongoDB, MySQL, OpenCV, Pandas, Git, GitHub, Postman">
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+    <linearGradient id="tl-chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#451126"/>
+      <stop offset="1" stop-color="#190B12"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .chip { animation: rise 0.8s ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1280" height="280" rx="18" fill="url(#tl-bg)"/>
+  <text x="56" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F8F0F3">The tools I reach for</text>
+  <text x="56" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#C77B9B">Verified from my resume.</text>
+  <!-- row 1 -->
+  <g class="chip" style="animation-delay:0.05s"><rect x="56" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="126" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Python</text></g>
+  <g class="chip" style="animation-delay:0.1s"><rect x="206" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="276" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">JavaScript</text></g>
+  <g class="chip" style="animation-delay:0.15s"><rect x="356" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="426" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">C++</text></g>
+  <g class="chip" style="animation-delay:0.2s"><rect x="506" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="576" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">React.js</text></g>
+  <g class="chip" style="animation-delay:0.25s"><rect x="656" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="726" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Node.js</text></g>
+  <g class="chip" style="animation-delay:0.3s"><rect x="806" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="876" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Express.js</text></g>
+  <g class="chip" style="animation-delay:0.35s"><rect x="956" y="116" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="1026" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">MongoDB</text></g>
+  <g class="chip" style="animation-delay:0.4s"><rect x="1106" y="116" width="118" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="1165" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">MySQL</text></g>
+  <!-- row 2 -->
+  <g class="chip" style="animation-delay:0.45s"><rect x="56" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="126" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Pandas</text></g>
+  <g class="chip" style="animation-delay:0.5s"><rect x="206" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="276" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">OpenCV</text></g>
+  <g class="chip" style="animation-delay:0.55s"><rect x="356" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="426" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">HTML5</text></g>
+  <g class="chip" style="animation-delay:0.6s"><rect x="506" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="576" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">CSS3</text></g>
+  <g class="chip" style="animation-delay:0.65s"><rect x="656" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="726" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Tailwind</text></g>
+  <g class="chip" style="animation-delay:0.7s"><rect x="806" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="876" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Git</text></g>
+  <g class="chip" style="animation-delay:0.75s"><rect x="956" y="186" width="140" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="1026" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">GitHub</text></g>
+  <g class="chip" style="animation-delay:0.8s"><rect x="1106" y="186" width="118" height="56" rx="12" fill="url(#tl-chip)" stroke="#701A3D" stroke-width="2"/><text x="1165" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8F0F3">Postman</text></g>
+</svg>

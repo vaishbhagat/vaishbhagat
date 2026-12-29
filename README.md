@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/vaishnavi-hero.svg" alt="Vaishnavi Bhagat, Software Developer, AI Engineer and Full Stack Web Developer, Pune, India" width="100%">
+<img src="assets/vaishnavi-hero.svg" alt="Hello, I am Vaishnavi Bhagat. Software Developer, AI Engineer and Full Stack Web Developer, Pune, India" width="100%">
 
 **Full stack developer and AI engineer · B.Tech CSE at IIIT Pune**
 
@@ -8,9 +8,11 @@
 
 </div>
 
+<br>
+
 ## About
 
-I build web applications and AI systems, from React and Node.js products to computer vision and machine learning models. Currently exploring generative AI, LLMs and agent frameworks.
+Building AI and full stack products, from the model to the interface. Currently exploring generative AI, LLMs and agent frameworks.
 
 ## Experience
 
@@ -23,6 +25,14 @@ I build web applications and AI systems, from React and Node.js products to comp
 
 - Built a responsive IPO dashboard with 30+ entries, with secure login and 99% accurate return calculations
 
+<div align="center">
+
+<img src="assets/achievements.svg" alt="Achievements: 450+ DSA problems solved, Odoo Hackathon 2026 finalist, Women Who Master Hackathon 2026 finalist, Deutsche Bank Engineering Mentee" width="100%">
+
+<img src="assets/projects.svg" alt="Selected projects: AI Job Preparation Platform, AI Smart Traffic Light Control, EV Charging Demand Prediction, and more on GitHub" width="100%">
+
+</div>
+
 ## Projects
 
 | Project | What it does | Tech |
@@ -32,6 +42,12 @@ I build web applications and AI systems, from React and Node.js products to comp
 | [EV Charging Demand Prediction](https://github.com/vaishbhagat/AI-Based-EV-Charging-Prediction-System) | Predicts charging demand from 59,000+ sessions (R² 0.75) | XGBoost, Random Forest, Pandas |
 | [More on my GitHub](https://github.com/vaishbhagat?tab=repositories) | Web apps, machine learning experiments and more | All repositories |
 
+<div align="center">
+
+<img src="assets/tools.svg" alt="Tools I reach for: Python, JavaScript, C++, React, Node.js, Express, HTML5, CSS3, Tailwind, MongoDB, MySQL, OpenCV, Pandas, Git, GitHub, Postman" width="100%">
+
+</div>
+
 ## Skills
 
 - **Languages:** Python, C++, JavaScript, SQL
@@ -40,14 +56,6 @@ I build web applications and AI systems, from React and Node.js products to comp
 - **Data:** Pandas, NumPy, EDA, Feature Engineering, Data Visualization
 - **Web:** React.js, Node.js, Express.js, HTML5, CSS3, REST APIs, JWT
 - **Databases & tools:** MongoDB, MySQL, Git, GitHub, Postman
-
-## Achievements
-
-- Solved 450+ coding problems across LeetCode and Striver's A2Z DSA Sheet
-- Finalist, Odoo Hackathon 2026 (out of 20,000+ teams)
-- Finalist, Women Who Master Hackathon 2026
-- Selected as Deutsche Bank Engineering Mentee (top 200 in India)
-- 97.73 percentile in Naukri Campus Young Turks 2025
 
 ## Education
 
