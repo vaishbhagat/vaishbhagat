@@ -8,7 +8,7 @@
 <a href="mailto:vaishnavibhagat2750@gmail.com"><img src="https://img.shields.io/badge/Email-1A1215?style=for-the-badge&logo=gmail&logoColor=F0A054" alt="Email" /></a>
 </p>
 
-<img src="./assets/about.svg" alt="Models are only useful once someone can use them. I work across data, model, API and interface." width="100%" />
+<img src="./assets/intro.svg" alt="Models are only useful once someone can use them. I work across data, model, API and interface." width="100%" />
 
 </div>
 
@@ -65,7 +65,7 @@
 <tr><td><a href="https://github.com/vaishbhagat/chatgpt-astra-challenge"><b>The Last Signal</b></a></td><td>A sci-fi detective game in the browser: 214 people missing, 30 minutes to find out why</td></tr>
 </table>
 
-<img src="./assets/achievements.svg" alt="450+ DSA problems solved, Odoo Hackathon 2026 finalist, top 3,000 of 90,000+ in Women Who Master 2026. Also Deutsche Bank Engineering Mentee and 97.73 percentile in Naukri Campus Young Turks 2025." width="100%" />
+<img src="./assets/awards.svg" alt="450+ DSA problems solved, Odoo Hackathon 2026 finalist, top 3,000 of 90,000+ in Women Who Master 2026. Also Deutsche Bank Engineering Mentee and 97.73 percentile in Naukri Campus Young Turks 2025." width="100%" />
 
 <h2>Where I've worked</h2>
 
@@ -73,7 +73,7 @@
 
 <h2>What I work with</h2>
 
-<img src="./assets/skills.svg" alt="Python, C++, JavaScript, SQL, YOLOv8, OpenCV, Scikit-learn, XGBoost, Gemini API, Pandas, NumPy, React, Node.js, Express, MongoDB, MySQL, Git, GitHub, Postman" width="100%" />
+<img src="./assets/model-summary.svg" alt="Python, C++, JavaScript, SQL, YOLOv8, OpenCV, Scikit-learn, XGBoost, Gemini API, Pandas, NumPy, React, Node.js, Express, MongoDB, MySQL, Git, GitHub, Postman" width="100%" />
 
 <p><b>Education:</b> B.Tech in Computer Science and Engineering, IIIT Pune, 2022 – 2026, CGPA 8.88/10</p>
 
@@ -87,4 +87,4 @@
 
 <br /><br />
 
-<a href="mailto:vaishnavibhagat2750@gmail.com"><img src="./assets/footer.svg" alt="Have a model that needs a product, or a product that needs a model? Let's talk." width="100%" /></a>
+<a href="mailto:vaishnavibhagat2750@gmail.com"><img src="./assets/lets-talk.svg" alt="Have a model that needs a product, or a product that needs a model? Let's talk." width="100%" /></a>

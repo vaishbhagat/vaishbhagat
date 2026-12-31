@@ -29,7 +29,7 @@ b += f'<circle cy="238" r="6" fill="{IV}">{A("cx","52;800;800",5,"0;.8;1")}{A("o
 for i, (c, n, d) in enumerate(nodes):
     x = 52+i*249.3
     b += f'<circle cx="{x}" cy="238" r="12" fill="{BG}" stroke="{c}" stroke-width="4"/>' + T(x-12, 282, n, 20, c, 700) + T(x-12, 307, d, 16, MU)
-save("about", 1040, 336, "Models are only useful once someone can use them. I work across data, model, API and interface.", b)
+save("intro", 1040, 336, "Models are only useful once someone can use them. I work across data, model, API and interface.", b)
 
 # ---------------------------------------------------------------- job prep (wide)
 b = ""
@@ -142,7 +142,7 @@ b += R(28, 152, 984, 34, CR, 6).replace("<rect ", '<rect opacity=".16" ').replac
 for i, (n, v, c) in enumerate(rowsx):
     b += T(40, 175+i*36, n, 18, c, 700, MONO) + f'<text xml:space="preserve" x="320" y="{175+i*36}" font-size="18" fill="{IV}" {MONO}>{v}</text>'
 b += f'<line x1="40" y1="410" x2="1000" y2="410" stroke="{MU}" stroke-opacity=".5"/>' + T(40, 440, "Status: still training", 18, SG, 700, MONO) + R(276, 425, 10, 19, SG, 0, inner=A("opacity", "1;0", 1.1, "0;.5", "discrete"))
-save("skills", 1040, 466, "Skills shown as a model summary: languages, vision and ML, LLMs, data, web, storage and tools, foundations", b)
+save("model-summary", 1040, 466, "Skills shown as a model summary: languages, vision and ML, LLMs, data, web, storage and tools, foundations", b)
 
 # ---------------------------------------------------------------- achievements
 b = ""
@@ -150,10 +150,10 @@ for i, (big, h, d, c) in enumerate((("450+", "DSA problems solved", "LeetCode an
     x = 40+i*336
     b += T(x-2, 82, big, 46, c, 700) + T(x, 122, h, 20, IV, 700) + T(x, 150, d, 17, MU)
 b += f'<line x1="40" y1="180" x2="1000" y2="180" stroke="{LINE}"/>' + T(40, 214, "Also: Deutsche Bank Engineering Mentee (top 200 in India), and 97.73 percentile in Naukri Campus Young Turks 2025.", 17, "#DCC9C0")
-save("achievements", 1040, 240, "450+ DSA problems, Odoo Hackathon 2026 finalist, top 3,000 in Women Who Master 2026", b)
+save("awards", 1040, 240, "450+ DSA problems, Odoo Hackathon 2026 finalist, top 3,000 in Women Who Master 2026", b)
 
 # ---------------------------------------------------------------- footer
 b = T(520, 72, "Have a model that needs a product, or a product that needs a model?", 28, IV, 700, a="middle") + T(520, 112, "Let's talk.", 25, CO, 700, a="middle")
 for i in range(52):
     b += f'<circle cx="{10+i*20}" cy="156" r="3" fill="{(CR,CO,SG)[i%3]}">{A("cy","156;144;156",3,begin=round(-i*.12,2) or None)}</circle>'
-save("footer", 1040, 180, "Have a model that needs a product, or a product that needs a model? Let's talk.", b)
+save("lets-talk", 1040, 180, "Have a model that needs a product, or a product that needs a model? Let's talk.", b)
